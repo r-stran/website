@@ -5,9 +5,9 @@ title: "About Me"
 
 ## Education
 
-<img src="images/UPENN_logo.png" width="60" style="vertical-align: middle; margin-right: 20px;"> M.A. in Statistics and Data Science -- Wharton, Penn '27
+<img src="images/UPENN_logo.png" width="55" style="vertical-align: middle; margin-right: 20px;"> M.A. in Statistics and Data Science -- Wharton, Penn '27
 
-<img src="images/UCSD_logo.png" width="60" style="vertical-align: middle; margin-right: 20px;"> B.S. in Mathematics and Cognitive Science (Double Major) -- UC San Diego '25
+<img src="images/UCSD_logo.png" width="55" style="vertical-align: middle; margin-right: 20px;"> B.S. in Mathematics and Cognitive Science (Double Major) -- UC San Diego '25
 
 ## Research Interests
 
