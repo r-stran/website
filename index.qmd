@@ -4,11 +4,11 @@ title: ""
 
 ::::: columns
 ::: {.column width="35%"}
-![](images/profile.png){width="100%"}
+![](images/profile.jpg){width="55%"}
 :::
 
 ::: {.column width="65%"}
-![](images/UniversityofPennsylvania_FullLogo_RGB.png){width="250px"}
+![](images/UniversityofPennsylvania_FullLogo_RGB.png){width="220px"}
 
 ## Ricky Sang Tran
 
