@@ -3,26 +3,28 @@ title: "About Me"
 ---
 
 
-## Education
+### Education
 
 <img src="images/UPENN_logo.png" width="55" style="vertical-align: middle; margin-right: 20px;"> M.A. in Statistics and Data Science -- Wharton, UPenn '27
 
 <img src="images/UCSD_logo.png" width="55" style="vertical-align: middle; margin-right: 20px;"> B.S. in Mathematics and Cognitive Science (Double Major) -- UC San Diego '25
 
-## Research Interests
+### Research Interests
 
--   Selective Inference
--   Uncertainty Quantification
--   Statistical Learning
+- Statistical inference 
+- Statistical machine learning 
+- Uncertainty quantification
 
-## Beyond Academia
+
+
+### Beyond Academia
 
 - Music production 
 - Working out 
 - Hiking 
 - Philosophy
 
-## Contact
+### Contact
 
 stran3 [at] wharton [dot] upenn [dot] edu
 

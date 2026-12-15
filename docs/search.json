@@ -4,7 +4,7 @@
     "href": "bio.html",
     "title": "About Me",
     "section": "",
-    "text": "M.A. in Statistics and Data Science – Wharton, UPenn ’27\n B.S. in Mathematics and Cognitive Science (Double Major) – UC San Diego ’25"
+    "text": "Education\n M.A. in Statistics and Data Science – Wharton, UPenn ’27\n B.S. in Mathematics and Cognitive Science (Double Major) – UC San Diego ’25\n\n\nResearch Interests\n\nStatistical inference\nStatistical machine learning\nUncertainty quantification\n\n\n\nBeyond Academia\n\nMusic production\nWorking out\nHiking\nPhilosophy\n\n\n\nContact\nstran3 [at] wharton [dot] upenn [dot] edu"
   },
   {
     "objectID": "bio.html#education",
@@ -39,7 +39,7 @@
     "href": "blog/index.html",
     "title": "Blog",
     "section": "",
-    "text": "My First Blog Post\n\n\n\n\n\n\n\n\nJun 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nMy Second Blog Post\n\n\n\n\n\n\n\n\nJun 16, 2026\n\n\n\n\n\nNo matching items"
+    "text": "A View From Somewhere\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog/posts/post1/Untitled.html",
@@ -88,7 +88,7 @@
     "href": "bio.html#research-interests",
     "title": "About Me",
     "section": "Research Interests",
-    "text": "Research Interests\n\nSelective Inference\nUncertainty Quantification\nStatistical Learning"
+    "text": "Research Interests\n\nStatistical inference\nStatistical machine learning\nUncertainty quantification"
   },
   {
     "objectID": "bio.html#personal-interests",
@@ -117,5 +117,40 @@
     "title": "",
     "section": "",
     "text": "Welcome to my personal website."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "Work in Progress\n\nRepresenting Uncertainty in Regression Tree Structures\nRicky S. Tran and Giles Hooker\nManuscript in preparation, 2026"
+  },
+  {
+    "objectID": "research/index.html#research-interests",
+    "href": "research/index.html#research-interests",
+    "title": "Research",
+    "section": "",
+    "text": "Statistical inference · Statistical machine learning · Uncertainty quantification"
+  },
+  {
+    "objectID": "research/index.html#working-papers",
+    "href": "research/index.html#working-papers",
+    "title": "Research",
+    "section": "Working Papers",
+    "text": "Working Papers\n\nRepresenting Uncertainty in Regression Tree Structures\nRicky S. Tran and Giles Hooker\nWorking paper, 2026."
+  },
+  {
+    "objectID": "research/index.html#work-in-progress",
+    "href": "research/index.html#work-in-progress",
+    "title": "Research",
+    "section": "",
+    "text": "Representing Uncertainty in Regression Tree Structures\nRicky S. Tran and Giles Hooker\nManuscript in preparation, 2026"
+  },
+  {
+    "objectID": "blog/posts/post1/index.html",
+    "href": "blog/posts/post1/index.html",
+    "title": "A View From Somewhere",
+    "section": "",
+    "text": "still writing …"
   }
 ]

@@ -1,0 +1,13 @@
+---
+title: "Research"
+---
+
+### Work in Progress
+
+::: {.research-card}
+**Representing Uncertainty in Regression Tree Structures**
+
+Ricky S. Tran and Giles Hooker
+
+*Manuscript in preparation, 2026*
+:::

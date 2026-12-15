@@ -1,0 +1,9 @@
+---
+title: "A View From Somewhere"
+# date: 2026-06-16
+categories:
+  - personal
+---
+
+still writing ...
+
