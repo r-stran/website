@@ -7,34 +7,6 @@
     "text": "Education\n M.A. in Statistics and Data Science – Wharton, UPenn ’27\n B.S. in Mathematics and Cognitive Science (Double Major) – UC San Diego ’25\n\n\nResearch Interests\n\nStatistical inference\nStatistical machine learning\nUncertainty quantification\n\n\n\nBeyond Academia\n\nMusic production\nWorking out\nHiking\nPhilosophy\n\n\n\nContact\nstran3 [at] wharton [dot] upenn [dot] edu"
   },
   {
-    "objectID": "bio.html#education",
-    "href": "bio.html#education",
-    "title": "About Me",
-    "section": "",
-    "text": "M.A. in Statistics and Data Science – Wharton, UPenn ’27\n B.S. in Mathematics and Cognitive Science (Double Major) – UC San Diego ’25"
-  },
-  {
-    "objectID": "bio.html#interests",
-    "href": "bio.html#interests",
-    "title": "About Me",
-    "section": "Interests",
-    "text": "Interests\n\nStatistical Learning\nSelective Inference\nUncertainty Quantification"
-  },
-  {
-    "objectID": "bio.html#contact",
-    "href": "bio.html#contact",
-    "title": "About Me",
-    "section": "Contact",
-    "text": "Contact\nstran3 [at] wharton [dot] upenn [dot] edu"
-  },
-  {
-    "objectID": "bio.html#studentemail.edu",
-    "href": "bio.html#studentemail.edu",
-    "title": "About Me",
-    "section": "student@email.edu",
-    "text": "student@email.edu"
-  },
-  {
     "objectID": "blog/index.html",
     "href": "blog/index.html",
     "title": "Blog",
@@ -42,74 +14,11 @@
     "text": "A View From Somewhere\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "blog/posts/post1/Untitled.html",
-    "href": "blog/posts/post1/Untitled.html",
-    "title": "My First Blog Post",
-    "section": "",
-    "text": "This is my first blog post. Example \\(\\LaTeX\\) equation: \\(\\frac{1}{2}\\sum_{i=1}^nx_i\\)"
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
-    "section": "",
-    "text": "Resume PDF"
-  },
-  {
-    "objectID": "resume.html#resume-pdf",
-    "href": "resume.html#resume-pdf",
-    "title": "Resume",
-    "section": "Resume PDF",
-    "text": "Resume PDF"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "",
     "section": "",
     "text": "Welcome to my personal website."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "bio.html#stran3email.edu",
-    "href": "bio.html#stran3email.edu",
-    "title": "About Me",
-    "section": "stran3@email.edu",
-    "text": "stran3@email.edu"
-  },
-  {
-    "objectID": "bio.html#research-interests",
-    "href": "bio.html#research-interests",
-    "title": "About Me",
-    "section": "Research Interests",
-    "text": "Research Interests\n\nStatistical inference\nStatistical machine learning\nUncertainty quantification"
-  },
-  {
-    "objectID": "bio.html#personal-interests",
-    "href": "bio.html#personal-interests",
-    "title": "About Me",
-    "section": "Personal Interests",
-    "text": "Personal Interests\n\nMusic P"
-  },
-  {
-    "objectID": "bio.html#beyond",
-    "href": "bio.html#beyond",
-    "title": "About Me",
-    "section": "Beyond",
-    "text": "Beyond\n\nMusic Production"
-  },
-  {
-    "objectID": "bio.html#beyond-academia",
-    "href": "bio.html#beyond-academia",
-    "title": "About Me",
-    "section": "Beyond Academia",
-    "text": "Beyond Academia\n\nMusic production\nWorking out\nHiking\nPhilosophy"
   },
   {
     "objectID": "index.html#ricky-sang-tran",
@@ -126,25 +35,11 @@
     "text": "Work in Progress\n\nRepresenting Uncertainty in Regression Tree Structures\nRicky S. Tran and Giles Hooker\nManuscript in preparation, 2026"
   },
   {
-    "objectID": "research/index.html#research-interests",
-    "href": "research/index.html#research-interests",
-    "title": "Research",
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
     "section": "",
-    "text": "Statistical inference · Statistical machine learning · Uncertainty quantification"
-  },
-  {
-    "objectID": "research/index.html#working-papers",
-    "href": "research/index.html#working-papers",
-    "title": "Research",
-    "section": "Working Papers",
-    "text": "Working Papers\n\nRepresenting Uncertainty in Regression Tree Structures\nRicky S. Tran and Giles Hooker\nWorking paper, 2026."
-  },
-  {
-    "objectID": "research/index.html#work-in-progress",
-    "href": "research/index.html#work-in-progress",
-    "title": "Research",
-    "section": "",
-    "text": "Representing Uncertainty in Regression Tree Structures\nRicky S. Tran and Giles Hooker\nManuscript in preparation, 2026"
+    "text": "Resume PDF"
   },
   {
     "objectID": "blog/posts/post1/index.html",

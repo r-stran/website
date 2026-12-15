@@ -6,7 +6,6 @@ website:
   title: ""
 
   navbar:
-
     left:
       - href: index.qmd
         text: Home
