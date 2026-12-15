@@ -1,8 +1,18 @@
-.Rproj.user
+# R and RStudio
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
 
+# Quarto
 /.quarto/
-
 **/*.quarto_ipynb
+*_cache/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+*~
