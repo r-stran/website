@@ -11,7 +11,7 @@ website:
         text: Home
       - href: bio.qmd
         text: About Me
-      - href: research/index.qmd
+      - href: research.qmd
         text: Research
       - href: notes/index.qmd
         text: Notes
